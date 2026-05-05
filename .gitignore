@@ -1,0 +1,23 @@
+# Окружение и кэш
+venv/
+**/venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Конфигурация редакторов
+.vscode/
+.idea/
+.pylintrc
+
+# Переменные окружения и БД
+.env
+db.sqlite3
+
+# Медиа и статика (пользовательские файлы)
+media/
+static/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
